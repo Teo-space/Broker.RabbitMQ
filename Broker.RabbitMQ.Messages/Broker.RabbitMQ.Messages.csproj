@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>disable</Nullable>
+
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<PackageOutputPath>..\Packages</PackageOutputPath>
+		
+		<Version>8.0.0</Version>
+		<Authors>iteo.space</Authors>
+		<Description>RabbitMQ Messages</Description>
+		<PackageProjectUrl>https://github.com/Teo-space?tab=repositories</PackageProjectUrl>
+	</PropertyGroup>
+
+</Project>

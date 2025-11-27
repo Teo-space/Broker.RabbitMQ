@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Broker.RabbitMQ.Consumer/Broker.RabbitMQ.Consumer.csproj" />
+  <Project Path="Broker.RabbitMQ.Messages/Broker.RabbitMQ.Messages.csproj" />
+  <Project Path="Broker.RabbitMQ.Producer/Broker.RabbitMQ.Producer.csproj" />
+  <Project Path="Broker.RabbitMQ/Broker.RabbitMQ.csproj" />
+  <Project Path="Examples/Examples.csproj" />
+</Solution>
